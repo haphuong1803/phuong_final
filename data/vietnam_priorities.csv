@@ -1,0 +1,6 @@
+priority_id,policy_name_vi,policy_name_en,w_gdp_growth,w_digital,w_ai,w_labor,w_equity,w_green,w_export
+1,Tăng trưởng toàn diện,Inclusive Growth,0.30,0.15,0.10,0.20,0.10,0.05,0.10
+2,Chuyển đổi số,Digital Transformation,0.15,0.30,0.20,0.10,0.05,0.05,0.15
+3,Phát triển AI,AI Development,0.15,0.20,0.30,0.10,0.05,0.05,0.15
+4,Bao trùm xã hội,Social Inclusion,0.15,0.10,0.05,0.25,0.25,0.10,0.10
+5,Tăng trưởng xanh,Green Growth,0.15,0.10,0.10,0.15,0.15,0.25,0.10
